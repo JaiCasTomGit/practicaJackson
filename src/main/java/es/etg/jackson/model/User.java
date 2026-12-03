@@ -1,4 +1,4 @@
-package es.etg.jackson;
+package es.etg.jackson.model;
 
 public class User {
     private int id;

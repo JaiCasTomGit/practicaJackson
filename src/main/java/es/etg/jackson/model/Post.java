@@ -1,4 +1,4 @@
-package es.etg.jackson;
+package es.etg.jackson.model;
 
 public class Post {
     private int userId;
