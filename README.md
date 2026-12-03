@@ -16,3 +16,6 @@ Nombre del usuario: Leanne Graham
 Email del usuario: Sincere@april.biz
 ```
 
+## Ejercicio 2 - Listar todos los usuarios
+
+*MODIFICAR - Se reutiliza la POJO User, Deserialización de colecciones (TypeReference): Explicar que al apuntar al endpoint /users (que devuelve un array JSON en lugar de un objeto único), se utiliza new TypeReference<List<User>>() {} en el readValue para evitar el borrado de tipos (type erasure) de Java y asegurar que Jackson cree una lista de instancias User en lugar de mapas genéricos (LinkedHashMap), volvemos a usar DeserializationFeature en false para evitar errores, se muestra el total de usuarios recuperados para imprimir los datos de cada usuario usando sus getters.*
