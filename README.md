@@ -30,3 +30,6 @@ Email del usuario: Sincere@april.biz
 
 ## Ejercicio 3 - Filtrar tareas
 
+- Se crea una nueva POJO (`Todo`), se encuentra empaquetada en `model`, tiene los atributos de un `Todo` (`userId`, `id`, `title` y `completed`) junto a sus getter/setter y un método toString().
+
+- En `Ejercicio3Jackson` se apunta al endpoint `/todos` y se usa `new TypeReference<List<Todo>>` para convertir el array JSON en una colección tipada
