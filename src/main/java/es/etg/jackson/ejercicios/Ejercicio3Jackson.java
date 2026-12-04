@@ -20,6 +20,7 @@ public class Ejercicio3Jackson {
     private static final String HEADER_ACCEPT_JSON = "application/json";
 
     private static final String MSG_TOTAL_TODOS = "Total de Todos: ";
+    private static final String MSG_TODOS_PENDIENTES = "Todos pendientes: ";
 
     public static void main(String[] args) throws Exception {
         
@@ -46,8 +47,11 @@ public class Ejercicio3Jackson {
         );
 
         System.out.println(MSG_TOTAL_TODOS + todos.size());
+        long pendientes =
         todos.stream()
             .filter(t -> !t.isCompleted())
             .count();
+        
+        System.out.println(MSG_TODOS_PENDIENTES + pendientes);
     }
 }
