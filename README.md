@@ -30,6 +30,13 @@ Email del usuario: Sincere@april.biz
 
 ## Ejercicio 3 - Filtrar tareas
 
-- Se crea una nueva POJO (`Todo`), se encuentra empaquetada en `model`, tiene los atributos de un `Todo` (`userId`, `id`, `title` y `completed`) junto a sus getter/setter y un método toString().
+- Se crea un nuevo POJO (`Todo`), se encuentra empaquetada en `model`, tiene los atributos de un `Todo` (`userId`, `id`, `title` y `completed`) junto a sus getter/setter y un método toString().
 
-- En `Ejercicio3Jackson` se apunta al endpoint `/todos` y se usa `new TypeReference<List<Todo>>` para convertir el array JSON en una colección tipada
+- En `Ejercicio3Jackson` se apunta al endpoint `/todos` y se usa `new TypeReference<List<Todo>>` para convertir el array JSON en una colección tipada y manteniendo el uso de `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` en `false`
+
+- Para saber que `Todos` no están completados se hace uso de `.filter` que analice las entradas con su getter `isCompleted()` declarando un parámetro `t` que cuando este sea `false` descarta aquellas que estén en `true` y las cuenta con `.count()`. Devolverá un `long` con las tareas pendientes.
+
+```bash
+Total de Todos: 200
+Todos pendientes: 110
+```
